@@ -1,1 +1,1 @@
-Tất cả thông tin chưa được xác minh **100%**, nếu có lỗi sai, vui lòng nhắn tin cho **Moderator/Staff**
+Tất cả thông tin chưa được xác minh **100%**, nếu có lỗi sai, vui lòng nhắn tin cho **Bộ phận quản lý Server**
