@@ -1,8 +1,8 @@
 # Chào mừng đến với Wiki Muối Team
 
 
-### Chào anh em! cũng như đã thấy wiki này. Bên trong Máy Chủ Muối do Muối Team tạo thường có các **nhiều trò hay**! Nếu vô bạn sẽ...
-* Nói chuyện với **người trên mạng và với bot**! Bạn có thể tập chửi ở nơi kênh được cho phép!
+### Chào mừng anh em đã đến với Wiki của Đế quốc Muối! Xin giới thiệu luôn, ở trong đó có rất **nhiều trò hay**! Nếu vô bạn sẽ...
+* Nói chuyện với **người trên mạng và với chat-bot**! Bạn có thể solo võ miệng ở nơi kênh được cho phép!
 * Gặp gỡ **nhiều người mới**! 
 * Có những trò chơi hay **khác nhau**!
 * Nếu anh em chưa vô máy chủ có thể vô link này (bom.so/ServerMuoi)
