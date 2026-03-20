@@ -1,7 +1,7 @@
 # Chào mừng đến với Wiki Muối Team
 
-# Đây là Wiki Muối Team!
-Chào anh em! cũng như đã thấy wiki này. Bên trong Máy Chủ Muối do Muối Team tạo thường có các **nhiều trò hay**! Nếu vô bạn sẽ...
+
+## Chào anh em! cũng như đã thấy wiki này. Bên trong Máy Chủ Muối do Muối Team tạo thường có các **nhiều trò hay**! Nếu vô bạn sẽ...
 Nói chuyện với **người trên mạng và với bot**! Bạn có thể tập chửi ở nơi kênh được cho phép!
 Gặp gỡ **nhiều người mới**! 
 Có những trò chơi hay **khác nhau**!
