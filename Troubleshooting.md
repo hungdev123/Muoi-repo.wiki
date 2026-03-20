@@ -1,2 +1,5 @@
 # Lỗi thường gặp
-ồ! ở đây chưa có lỗi nào cả... Hãy báo cáo lỗi ở mục "Issues" để update thêm lỗi thường gặp nhé!
+### Tại sao khi tôi qua phần "code" thì giao diện bị lỗi?<br>
+=> Đó là do lỗi display đến cả host cũng không sửa được, bạn hãy reset lại trang nhé!
+
+Hãy comment thêm lỗi ở mục "Issues"
