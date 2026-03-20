@@ -7,7 +7,7 @@
 
 - [DTH](DTH)
 - [Hunggg](Hunggg)
-- [ConeUI](ConUI)
+- [ConeUI](ConeUI)
 
 
 ## ❓ Hỗ trợ
