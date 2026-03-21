@@ -1,1 +1,1 @@
-**Kera** - lúc trước cô ấy từng là Manager (Studio Dự Án Người Việt)[https://scratch.mit.edu/studios/33509364] giờ cô ấy đã là nhân viên đại lý tại ServerMuoi
+**Kera** - lúc trước cô ấy từng là Manager [Studio Dự Án Người Việt](https://scratch.mit.edu/studios/33509364), giờ cô ấy đã là nhân viên đại lý xuất sắc tại ServerMuoi
