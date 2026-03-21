@@ -1,4 +1,4 @@
-# Chào mừng đến với Wiki Muối Team
+# Wiki of Muối Team
 
 
 ### Chào mừng anh em đã đến với Wiki của Đế quốc Muối! Trong đó thì có rất **nhiều trò hay**! Nếu vô bạn sẽ...
