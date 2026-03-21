@@ -1,7 +1,7 @@
 # Chào mừng đến với Wiki Muối Team
 
 
-### Chào mừng anh em đã đến với Wiki của Đế quốc Muối! Xin giới thiệu luôn, ở trong đó có rất **nhiều trò hay**! Nếu vô bạn sẽ...
+### Chào mừng anh em đã đến với Wiki của Đế quốc Muối! Trong đó thì có rất **nhiều trò hay**! Nếu vô bạn sẽ...
 * Nói chuyện với **người trên mạng và với chat-bot**! Bạn có thể solo võ miệng ở nơi kênh được cho phép!
 * Gặp gỡ **nhiều người mới**! 
 * Có những trò chơi hay **khác nhau**!
