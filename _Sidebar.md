@@ -8,6 +8,9 @@
 - [DTH](DTH)
 - [Hunggg](Hunggg)
 - [ConeUI](ConeUI)
+- [Kera](Kera)
+- [Damn](Damn)
+- [Hốc Trưởng](Huydisciple)
 
 
 ## ❓ Hỗ trợ
