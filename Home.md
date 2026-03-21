@@ -9,4 +9,4 @@
 * Thông tin bên trong máy chủ anh em chưa nắm rõ có thể qua bên phải này tìm hiểu! ----->
 * Anh em nếu chưa biết tạo tài khoản có thể qua link chính chủ hướng dẫn! [Cách tạo tài khoản](https://support.discord.com/hc/vi/articles/360033931551-B%E1%BA%AFt-%C4%91%E1%BA%A7u).
 
-<img width="1024" height="1024" alt="c9f3fe15-ef90-4812-a1c0-13e817f6979b" src="https://github.com/user-attachments/assets/4ffa50fc-1948-4b0b-bfff-aa18d1135890" />
+<img width="500" height="500" alt="c9f3fe15-ef90-4812-a1c0-13e817f6979b" src="https://github.com/user-attachments/assets/4ffa50fc-1948-4b0b-bfff-aa18d1135890" />
