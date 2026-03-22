@@ -1,6 +1,6 @@
 ![License](https://i.ibb.co/Z6pnLwtz/costume2.png)
 
-MIT License
+**MIT License**
 
 Copyright (c) 2026 Hunggg
 
