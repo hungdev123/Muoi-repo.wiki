@@ -4,7 +4,7 @@
 ### Chào mừng anh em đã đến với Wiki của Đế quốc Muối! Trong đó thì có rất **nhiều trò hay**! Nếu vô bạn sẽ...
 * Được giao lưu với **nhiều người và với chat-bot**! Bạn cũng có thể solo võ miệng ở nơi kênh được cho phép
 * Có những trò chơi hay khác nhau!
-* Anh em nào chưa vô máy chủ có thể vô link này [ServerMuoi](https://bom.so/ServerMuoi)
+* Anh em nào chưa vô máy chủ có thể vô link này [Đế quốc muối](https://bom.so/ServerMuoi)
 * Nếu anh em chưa nắm rõ thông tin máy chủ thì có thể qua bên này tìm hiểu thêm! ----->
 * Anh em nếu chưa biết tạo tài khoản có thể qua link chính chủ hướng dẫn! [Cách tạo tài khoản](https://support.discord.com/hc/vi/articles/360033931551-B%E1%BA%AFt-%C4%91%E1%BA%A7u).
 
