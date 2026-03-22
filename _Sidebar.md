@@ -2,6 +2,7 @@
 
 - [🏠 Trang chủ](Home)
 - [📖 Giới thiệu](Introduction)
+- [📝 MIT License](LICENSE)
 
 ## 🛠 Các người dùng nổi bật
 
