@@ -1,3 +1,3 @@
 ## Giới thiệu
 
-**ConeUI - Đức** là một thành viên của Muối Team, anh cũng từng là manager của [Studio Dự Án Người Việt](https://scratch.mit.edu/studios/33509364) và giờ anh ta cũng là 1 Moderator nhiệt huyết của Đế quốc Muối.
+**ConeUI (Đức)** - Anh ấy từng là Manager ở [Dự Án Người Việt](https://scratch.mit.edu/studios/33509364) khi bị đuổi do sự chán ghét của Host thì anh đã là **Quản lý chính của Đế Quối Muối**.
