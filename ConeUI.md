@@ -8,3 +8,6 @@
 * Ảnh đại diện (24/7):
 > ![Avatar](https://uploads.scratch.mit.edu/get_image/user/161481268_60x60.png)
 
+> [!TIP]
+> Anh ta rất lười online.
+
