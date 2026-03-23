@@ -12,5 +12,7 @@ Anh cũng góp một phần trong "drama" của **Studio Dự Án Người Việ
 
 DTH đã rời bỏ Scratch một thời gian và chỉ hoạt động trên Discord nhưng thực ra anh ta đang bảo vệ Studio Dự Án Người Việt nhưng sau này Studio đó càng ngày vô dụng đi, anh ta quyết định không quan tâm nhưng vẫn hoạt động trên đó bình thường.
 
+> [!TIP]
+> Anh ta thích muối hoặc ăn muối.
 
 _(Chưa đầy đủ thông tin)_
