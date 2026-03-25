@@ -1,1 +1,1 @@
-**Kera** - Lúc trước cô ấy từng là Manager [Studio Dự Án Người Việt](https://scratch.mit.edu/studios/33509364) và cũng là Host của [Studio Chúng Tôi Là Người Việt Nam](https://scratch.mit.edu/studios/50909944/), giờ cô ấy là nhân viên đại lý xuất sắc tại Đế quốc Muối.
+**Kera** - Hiện giờ cô ấy là Host của [Studio Chúng Tôi Là Người Việt Nam](https://scratch.mit.edu/studios/50909944/), và là nhân viên đại lý xuất sắc tại Đế quốc Muối.
