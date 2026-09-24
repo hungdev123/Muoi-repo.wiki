@@ -1,4 +1,4 @@
-# Wiki of Muối Team
+# Wiki of Muối Team [Trang ngừng hoạt động, thông tin cũ chưa được cập nhật.]
 
 
 ### Chào mừng anh em đã đến với Wiki của Đế quốc Muối! Trong đó thì có rất **nhiều trò hay**! Nếu vô bạn sẽ...
